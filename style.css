@@ -4,6 +4,10 @@ body {
     margin: 0;
 }
 
+:root {
+    --contact-link-color: #8fd3ff;
+}
+
 nav {
     background-color: #253035;
 }
@@ -73,6 +77,10 @@ img {
     margin: 0;
 }
 .contact-list p { margin: 0; overflow-wrap: anywhere; }
+.contact-list a {
+    color: var(--contact-link-color);
+    text-decoration: none;
+}
 
 /* ---------- Cards ---------- */
 .card {
