@@ -8,6 +8,30 @@ nav {
     background-color: #253035;
 }
 
+.navbar {
+    min-height: 56px;
+}
+
+.container-fluid,
+.d-flex,
+.align-items-center,
+.gap-2 {
+    box-sizing: border-box;
+}
+
+.container-fluid {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.75rem 1rem;
+}
+
+.d-flex { display: flex; }
+.align-items-center { align-items: center; }
+.gap-2 { gap: 0.5rem; }
+.navbar-brand { text-decoration: none; }
+.me-auto { margin-right: auto; }
+
 img {
     max-width: 100%;
     height: auto;
@@ -72,6 +96,20 @@ img {
     padding: 0.5rem 1rem;
     text-decoration: none;
     border-radius: 6px;
+}
+
+.card > div > .btn-solid {
+    background-color: #3c5564;
+    color: #fff8dc;
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn-solid[aria-disabled="true"] {
+    cursor: default;
+    opacity: 0.75;
 }
 
 /* ---------- Tablet (>= 768px) ---------- */
