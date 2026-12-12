@@ -3,6 +3,7 @@ body {
     color: #fff8dc;
     margin: 0;
     font-family: "Segoe UI", sans-serif;
+    text-decoration: none; Color: white;
 }
 
 nav {
@@ -74,8 +75,6 @@ img {
     margin: 0;
 }
 .contact-list p { margin: 0; overflow-wrap: anywhere; }
-
-.contact-list a {text-decoration: none; Color: white;}
 
 /* ---------- Cards ---------- */
 .card {
