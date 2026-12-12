@@ -3,7 +3,19 @@ body {
     color: #fff8dc;
     margin: 0;
     font-family: "Segoe UI", sans-serif;
-    text-decoration: none;
+}
+
+a {
+    color: #b8d7e8;
+}
+
+a:hover {
+    color: #fff8dc;
+}
+
+a:focus-visible {
+    outline: 2px solid #fff8dc;
+    outline-offset: 2px;
 }
 
 nav {
@@ -75,7 +87,8 @@ img {
     margin: 0;
 }
 .contact-list p { margin: 0; overflow-wrap: anywhere; }
-.contact-list a {text-decoration: none; }
+.about a,
+.contact-list a { text-decoration: none; }
 
 /* ---------- Cards ---------- */
 .card {
@@ -92,7 +105,7 @@ img {
 .card-img-top { width: 100%; max-height: 220px; object-fit: cover; }
 .card-title { font-size: clamp(1.15rem, 2.5vw, 1.5rem); }
 
-.card > div > a {
+.btn-solid {
     background-color: #3c5564;
     color: #fff8dc;
     display: inline-block;
@@ -101,13 +114,9 @@ img {
     text-decoration: none;
 }
 
-.card > div > .btn-solid {
-    background-color: #3c5564;
+.btn-solid:hover {
     color: #fff8dc;
-    display: inline-block;
-    padding: 0.5rem 1rem;
-    text-decoration: none;
-    border-radius: 6px;
+    background-color: #4b6879;
 }
 
 .btn-solid[aria-disabled="true"] {
