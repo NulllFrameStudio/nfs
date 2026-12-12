@@ -75,7 +75,7 @@ img {
     margin: 0;
 }
 .contact-list p { margin: 0; overflow-wrap: anywhere; }
-.contact-list a {text-decoration: none; display: inline-block; Color: #fff8dc;}
+.contact-list > p > a {text-decoration: none; display: inline-block; Color: #fff8dc;}
 
 /* ---------- Cards ---------- */
 .card {
