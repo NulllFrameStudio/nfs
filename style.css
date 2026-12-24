@@ -94,7 +94,7 @@ img {
 .card-title { font-size: clamp(1.15rem, 2.5vw, 1.5rem); }
 
 .card > div > a {
-    background-color: #c1e0e2;
+    background-color: #3c5564;
     color: #fff8dc;
     display: inline-block;
     padding: 0.5rem 1rem;
@@ -103,7 +103,7 @@ img {
 }
 
 .card > div > .btn-solid {
-    background-color: #c1e0e2;
+    background-color: #3c5564;
     color: #fff8dc;
     display: inline-block;
     padding: 0.5rem 1rem;
