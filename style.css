@@ -75,7 +75,7 @@ img {
     margin: 0;
 }
 .contact-list p { margin: 0; overflow-wrap: anywhere; }
-.contact-list > p > a {text-decoration: none; display: inline-block; Color: #3c5564;}
+.contact-list > p > a {text-decoration: none; display: inline-block; Color: #c1e0e2;}
 
 /* ---------- Cards ---------- */
 .card {
@@ -89,12 +89,12 @@ img {
 }
 .card-body { padding: 1rem; }
 .card-body p { overflow-wrap: anywhere; }
-.card-body > p > a{text-decoration: none; display: inline-block; Color: #3c5564;}
+.card-body > p > a{text-decoration: none; display: inline-block; Color: #c1e0e2;}
 .card-img-top { width: 100%; max-height: 220px; object-fit: cover; }
 .card-title { font-size: clamp(1.15rem, 2.5vw, 1.5rem); }
 
 .card > div > a {
-    background-color: #3c5564;
+    background-color: #c1e0e2;
     color: #fff8dc;
     display: inline-block;
     padding: 0.5rem 1rem;
@@ -103,7 +103,7 @@ img {
 }
 
 .card > div > .btn-solid {
-    background-color: #3c5564;
+    background-color: #c1e0e2;
     color: #fff8dc;
     display: inline-block;
     padding: 0.5rem 1rem;
